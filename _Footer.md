@@ -1,3 +1,3 @@
-扫码体验可乐喜剧小程序
-
-![gh_06cee22dec18_258.jpg](https://i.loli.net/2019/11/13/rFPsLEadmutTwhi.jpg)
+微信搜索 **可乐喜剧Beta** 是用本小程序
+- 作者：稀饭
+- 联系方式：xifan233@163.com
